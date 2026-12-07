@@ -54,6 +54,10 @@
   margin-top: 22px;
 }
 
+.sim-panel > .grid.two + .checklist {
+  margin-top: 24px;
+}
+
 .choice input,
 .checklist input {
   width: 18px;
@@ -73,13 +77,52 @@
   transform: none;
 }
 
+@media (max-width: 960px) {
+  .hero-grid,
+  .simulation-shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-art {
+    display: block;
+    width: 100%;
+    max-width: min(100%, 560px);
+  }
+}
+
 @media (max-width: 640px) {
+  .hero-grid {
+    gap: 24px;
+  }
+
+  .hero h1 {
+    font-size: clamp(30px, 9vw, 40px);
+  }
+
+  .hero .hero-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    margin-block: 24px;
+  }
+
+  .hero .hero-actions .btn {
+    min-width: 0;
+    padding: 8px 14px;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+
+  .sim-panel > .grid.two {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .content > .wrap > .card + .section-title,
   .content > .wrap > .grid + .section-title {
     margin-top: 40px;
   }
 
-  .sim-panel > .notice + .checklist {
+  .sim-panel > .notice + .checklist,
+  .sim-panel > .grid.two + .checklist {
     margin-top: 20px;
   }
 }
