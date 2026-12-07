@@ -27,7 +27,18 @@ const official = `<p class="source">공식 출처: <a href="https://www.mma.go.k
 const hero=(eyebrow,title,desc)=>`<section class="page-hero"><div class="wrap"><span class="eyebrow">${eyebrow}</span><h1>${title}</h1><p>${desc}</p></div></section>`;
 
 function home(){return `<section class="hero"><div class="wrap hero-grid"><div><span class="eyebrow">병역판정검사 모의 시뮬레이터</span><h1>나의 병역판정검사,<br>미리 알아보세요.</h1><p>신체조건에 따른 참고 기준부터 실제 검사 절차까지. 병역판정검사를 앞두고 궁금했던 정보를 한곳에서 확인해 보세요.</p><div class="hero-actions"><a class="btn" href="/milcheck/simulation/">모의 신체검사 시작하기</a><a class="btn secondary" href="/milcheck/grades/">신체등급 기준 알아보기</a></div><div class="trust"><span>회원가입 없이 이용</span><span>공식 자료 기반</span><span>건강정보 서버 미저장</span></div></div><img class="hero-art" src="/milcheck/assets/hero-3d.png" width="640" height="520" alt="의료 체크리스트와 체중계로 구성한 MILCHECK 3D 브랜드 일러스트"></div></section>
-<section class="section"><div class="wrap"><div class="section-title"><span class="eyebrow">핵심 서비스</span><h2>복잡한 검사를 네 가지 도구로 정리했어요</h2><p>계산 가능한 기준과 전문의 확인이 필요한 영역을 명확히 구분합니다.</p></div><div class="grid four">
+<section class="section"><div class="wrap">
+<section class="notice home-use-notice" aria-labelledby="home-use-notice-title">
+  <h2 id="home-use-notice-title">이용 전에 꼭 기억해 주세요</h2>
+  <ul>
+    <li>MILCHECK는 병무청에서 운영하는 공식 서비스가 아닙니다.</li>
+    <li>모의 검사와 계산 결과는 참고용이며 실제 신체등급을 예측하거나 확정하지 않습니다.</li>
+    <li>질환별 판단은 병역판정검사의사의 검사와 현행 규칙에 따라 달라질 수 있습니다.</li>
+    <li>개인별 검사 일정과 준비 서류는 병무청 통지서와 관할 지방병무청 안내가 우선합니다.</li>
+    <li>법령이나 검사 기준이 개정될 수 있으므로 실제 검사 전에 공식 자료를 다시 확인해 주세요.</li>
+  </ul>
+</section>
+<div class="section-title"><span class="eyebrow">핵심 서비스</span><h2>복잡한 검사를 네 가지 도구로 정리했어요</h2><p>계산 가능한 기준과 전문의 확인이 필요한 영역을 명확히 구분합니다.</p></div><div class="grid four">
 ${feature('01','병역판정 모의 검사','주요 검사 항목을 단계별로 탐색하고 준비사항을 정리합니다.','/simulation/','/assets/hero-3d.png')}
 ${feature('02','신장·체중 계산기','BMI와 현행 신장·체중 참고 구간을 확인합니다.','/bmi/','/assets/bmi-3d.png')}
 ${feature('03','질환별 기준 검색','검사 과목과 공식 확인 경로를 빠르게 찾습니다.','/criteria/','/assets/search-3d.png')}

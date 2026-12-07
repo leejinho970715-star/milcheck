@@ -1,4 +1,21 @@
 /* Layout refinements requested after public visual review. */
+.home-use-notice {
+  margin-bottom: clamp(36px, 6vw, 64px);
+}
+
+.home-use-notice h2 {
+  margin: 0;
+  font-size: clamp(20px, 4vw, 24px);
+  line-height: 1.35;
+}
+
+.home-use-notice ul {
+  display: grid;
+  gap: 8px;
+  margin: 16px 0 0;
+  padding-inline-start: 1.25em;
+}
+
 .content > .wrap > .card + .section-title,
 .content > .wrap > .grid + .section-title {
   margin-top: 52px;

@@ -1,8 +1,20 @@
 .adfit-slot {
+  container-type: inline-size;
+  overflow: clip;
+  background: #f8fbf9;
+}
+
+.adfit-placement {
   display: flex;
   justify-content: center;
   align-items: center;
   min-height: 132px;
-  padding: 16px 20px;
-  background: #f8fbf9;
+  padding-block: 16px;
+  padding-inline: clamp(0px, (100% - 320px) / 2, 20px);
+}
+
+@container (width < 320px) {
+  .adfit-placement {
+    display: none;
+  }
 }
